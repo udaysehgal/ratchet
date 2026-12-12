@@ -72,6 +72,9 @@ export default function UnlocksPage() {
             </a>
             .
           </p>
+          <Link href="/unlock-replay" className="self-start text-sm font-medium text-primary hover:underline">
+            Open Unlock Replay →
+          </Link>
         </header>
 
         {isLoading ? (
