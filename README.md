@@ -139,6 +139,12 @@ team tokens can only leave as DLMM asks at ≥ 1.25× the graduation price. The 
 below-floor asks and floor cuts refused, a buyer lifting the ask with proceeds reaching the team
 only through the vault. [Spec](docs/VAULT.md) · [transactions](docs/EVIDENCE.md#devnet-the-vault-enforcing-the-ladder-on-chain)
 
+## CoinGecko Long Tail · Unlock Replay
+
+[Unlock Replay](docs/UNLOCK-REPLAY.md) is the feature built for the December 2026 hackathon.
+It aligns CoinGecko pool history with documented Solana team events from Ratchet’s unlock
+study. The guide covers setup, data sources and the submission plan.
+
 ## Run it locally
 
 ```bash
